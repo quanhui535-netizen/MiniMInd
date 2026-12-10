@@ -1,0 +1,23 @@
+屏蔽所有模型权重文件
+*.pth
+out/
+checkpoints/
+
+# 2. 屏蔽所有数据集大文件
+*.jsonl
+dataset/dataset/
+
+# 3. 屏蔽压缩包
+*.zip
+*.tar.gz
+
+# 4. 屏蔽 Python 缓存和编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 5. 屏蔽 VSCode 和系统生成的临时文件
+.vscode/
+*.code-workspace
+.DS_Store
